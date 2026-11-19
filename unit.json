@@ -4141,6 +4141,21 @@
     "isAwakened": false,
     "skins": []
   },
+  "260": {
+    "id": 260,
+    "codeName": "Dstrong",
+    "names": {
+      "en": "Brenna"
+    },
+    "rarity": "legendary",
+    "faction": "Draconis",
+    "class": "Warrior",
+    "job": "tank",
+    "mainRole": "Tank",
+    "secondRole": "Control",
+    "isAwakened": false,
+    "skins": []
+  },
   "1003": {
     "id": 1003,
     "codeName": "BossDragonKnight",
