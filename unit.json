@@ -4156,6 +4156,21 @@
     "isAwakened": false,
     "skins": []
   },
+  "261": {
+    "id": 261,
+    "codeName": "TWOB",
+    "names": {
+      "en": "Fidella"
+    },
+    "rarity": "elite",
+    "faction": "Celestial",
+    "class": "Warrior",
+    "job": "tank",
+    "mainRole": "Continuous Damage",
+    "secondRole": "Buff",
+    "isAwakened": false,
+    "skins": []
+  },
   "1003": {
     "id": 1003,
     "codeName": "BossDragonKnight",
@@ -4979,6 +4994,30 @@
       "en": "Plaguebound Knight"
     },
     "faction": "Hypogean",
+    "class": "Mage",
+    "job": "magician",
+    "isAwakened": false,
+    "skins": []
+  },
+  "1270": {
+    "id": 1270,
+    "codeName": "BossRockWorm",
+    "names": {
+      "en": "Great Sandmaw"
+    },
+    "faction": "Dimensional",
+    "class": "Mage",
+    "job": "magician",
+    "isAwakened": false,
+    "skins": []
+  },
+  "1271": {
+    "id": 1271,
+    "codeName": "BossRockWormMini",
+    "names": {
+      "en": "Tidedrinker Larva"
+    },
+    "faction": "Dimensional",
     "class": "Mage",
     "job": "magician",
     "isAwakened": false,
