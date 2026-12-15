@@ -3694,7 +3694,12 @@
     "mainRole": "Burst Damage",
     "secondRole": "Buff",
     "isAwakened": false,
-    "skins": []
+    "skins": [
+      {
+        "id": 23002,
+        "name": "Moonlit Iceheart"
+      }
+    ]
   },
   "231": {
     "id": 231,
@@ -4168,6 +4173,36 @@
     "job": "tank",
     "mainRole": "Continuous Damage",
     "secondRole": "Buff",
+    "isAwakened": false,
+    "skins": []
+  },
+  "262": {
+    "id": 262,
+    "codeName": "Hestia",
+    "names": {
+      "en": "Hestia"
+    },
+    "rarity": "elite",
+    "faction": "Dimensional",
+    "class": "Mage",
+    "job": "magician",
+    "mainRole": "Buff",
+    "secondRole": "Debuff",
+    "isAwakened": false,
+    "skins": []
+  },
+  "263": {
+    "id": 263,
+    "codeName": "Ais",
+    "names": {
+      "en": "Ais Wallenstein"
+    },
+    "rarity": "elite",
+    "faction": "Dimensional",
+    "class": "Ranger",
+    "job": "archer",
+    "mainRole": "Continuous Damage",
+    "secondRole": "Burst Damage",
     "isAwakened": false,
     "skins": []
   },
@@ -5405,6 +5440,19 @@
     "codeName": "CandleDog",
     "names": {
       "en": "Blazefang"
+    },
+    "rarity": "legendary",
+    "faction": "Dimensional",
+    "class": "Warrior",
+    "job": "tank",
+    "isAwakened": false,
+    "skins": []
+  },
+  "6031": {
+    "id": 6031,
+    "codeName": "Griffon",
+    "names": {
+      "en": "Regal Frostwing"
     },
     "rarity": "legendary",
     "faction": "Dimensional",

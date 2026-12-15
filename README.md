@@ -144,8 +144,8 @@ The assets have been upscaled by using [waifu2x](https://github.com/nihui/waifu2
 
 ## Stats
 <!-- stats-start -->
- - 2,369 unit icons
- - 3,207 unit icons by id
- - 394,683 framed unit icons
+ - 2,385 unit icons
+ - 3,227 unit icons by id
+ - 398,341 framed unit icons
  - 3,312 collection icons
 <!-- stats-end -->
