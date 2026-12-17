@@ -1,0 +1,191 @@
+{
+  "astrolabe_tag_1": {
+    "id": "astrolabe_tag_1",
+    "file": "elder_tree_icon/astrolabe_tag_1.webp",
+    "class": "Warrior",
+    "classId": 1,
+    "variant": "default",
+    "names": {
+      "en": "Dura's Might"
+    },
+    "description": "Boosted Warrior Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_1.png"
+  },
+  "astrolabe_tag_2": {
+    "id": "astrolabe_tag_2",
+    "file": "elder_tree_icon/astrolabe_tag_2.webp",
+    "class": "Tank",
+    "classId": 2,
+    "variant": "default",
+    "names": {
+      "en": "Dura's Fortitude"
+    },
+    "description": "Boosted Tank Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_2.png"
+  },
+  "astrolabe_tag_3": {
+    "id": "astrolabe_tag_3",
+    "file": "elder_tree_icon/astrolabe_tag_3.webp",
+    "class": "Ranger",
+    "classId": 3,
+    "variant": "default",
+    "names": {
+      "en": "Dura's Celerity"
+    },
+    "description": "Boosted Ranger Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_3.png"
+  },
+  "astrolabe_tag_4": {
+    "id": "astrolabe_tag_4",
+    "file": "elder_tree_icon/astrolabe_tag_4.webp",
+    "class": "Mage",
+    "classId": 4,
+    "variant": "default",
+    "names": {
+      "en": "Dura's Sorcery"
+    },
+    "description": "Boosted Mage Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_4.png"
+  },
+  "astrolabe_tag_5": {
+    "id": "astrolabe_tag_5",
+    "file": "elder_tree_icon/astrolabe_tag_5.webp",
+    "class": "Support",
+    "classId": 5,
+    "variant": "default",
+    "names": {
+      "en": "Dura's Sustenance"
+    },
+    "description": "Boosted Support Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_5.png"
+  },
+  "astrolabe_tag_dark_1": {
+    "id": "astrolabe_tag_dark_1",
+    "file": "elder_tree_icon/astrolabe_tag_dark_1.webp",
+    "class": "Warrior",
+    "classId": 1,
+    "variant": "dark",
+    "names": {
+      "en": "Dura's Might"
+    },
+    "description": "Boosted Warrior Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_dark_1.png"
+  },
+  "astrolabe_tag_dark_2": {
+    "id": "astrolabe_tag_dark_2",
+    "file": "elder_tree_icon/astrolabe_tag_dark_2.webp",
+    "class": "Tank",
+    "classId": 2,
+    "variant": "dark",
+    "names": {
+      "en": "Dura's Fortitude"
+    },
+    "description": "Boosted Tank Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_dark_2.png"
+  },
+  "astrolabe_tag_dark_3": {
+    "id": "astrolabe_tag_dark_3",
+    "file": "elder_tree_icon/astrolabe_tag_dark_3.webp",
+    "class": "Ranger",
+    "classId": 3,
+    "variant": "dark",
+    "names": {
+      "en": "Dura's Celerity"
+    },
+    "description": "Boosted Ranger Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_dark_3.png"
+  },
+  "astrolabe_tag_dark_4": {
+    "id": "astrolabe_tag_dark_4",
+    "file": "elder_tree_icon/astrolabe_tag_dark_4.webp",
+    "class": "Mage",
+    "classId": 4,
+    "variant": "dark",
+    "names": {
+      "en": "Dura's Sorcery"
+    },
+    "description": "Boosted Mage Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_dark_4.png"
+  },
+  "astrolabe_tag_dark_5": {
+    "id": "astrolabe_tag_dark_5",
+    "file": "elder_tree_icon/astrolabe_tag_dark_5.webp",
+    "class": "Support",
+    "classId": 5,
+    "variant": "dark",
+    "names": {
+      "en": "Dura's Sustenance"
+    },
+    "description": "Boosted Support Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_dark_5.png"
+  },
+  "astrolabe_tag_light_1": {
+    "id": "astrolabe_tag_light_1",
+    "file": "elder_tree_icon/astrolabe_tag_light_1.webp",
+    "class": "Warrior",
+    "classId": 1,
+    "variant": "light",
+    "names": {
+      "en": "Dura's Might"
+    },
+    "description": "Boosted Warrior Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_light_1.png"
+  },
+  "astrolabe_tag_light_2": {
+    "id": "astrolabe_tag_light_2",
+    "file": "elder_tree_icon/astrolabe_tag_light_2.webp",
+    "class": "Tank",
+    "classId": 2,
+    "variant": "light",
+    "names": {
+      "en": "Dura's Fortitude"
+    },
+    "description": "Boosted Tank Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_light_2.png"
+  },
+  "astrolabe_tag_light_3": {
+    "id": "astrolabe_tag_light_3",
+    "file": "elder_tree_icon/astrolabe_tag_light_3.webp",
+    "class": "Ranger",
+    "classId": 3,
+    "variant": "light",
+    "names": {
+      "en": "Dura's Celerity"
+    },
+    "description": "Boosted Ranger Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_light_3.png"
+  },
+  "astrolabe_tag_light_4": {
+    "id": "astrolabe_tag_light_4",
+    "file": "elder_tree_icon/astrolabe_tag_light_4.webp",
+    "class": "Mage",
+    "classId": 4,
+    "variant": "light",
+    "names": {
+      "en": "Dura's Sorcery"
+    },
+    "description": "Boosted Mage Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_light_4.png"
+  },
+  "astrolabe_tag_light_5": {
+    "id": "astrolabe_tag_light_5",
+    "file": "elder_tree_icon/astrolabe_tag_light_5.webp",
+    "class": "Support",
+    "classId": 5,
+    "variant": "light",
+    "names": {
+      "en": "Dura's Sustenance"
+    },
+    "description": "Boosted Support Attributes",
+    "source": "res/ui/panel/battle/astrolabe_tag_light_5.png"
+  },
+  "astrolabe_tree": {
+    "id": "astrolabe_tree",
+    "file": "elder_tree_icon/astrolabe_tree.webp",
+    "variant": "tree",
+    "names": {
+      "en": "Elder Tree"
+    },
+    "source": "res/ui/panel/battle/astrolabe_tree.png"
+  }
+}

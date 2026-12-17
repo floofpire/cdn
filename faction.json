@@ -1,0 +1,106 @@
+{
+  "1": {
+    "id": 1,
+    "codeName": "Human",
+    "file": "faction_icon/faction_1.webp",
+    "name": "Lightbearer",
+    "names": {
+      "en": "Lightbearer"
+    },
+    "displayName": "Lightbearers",
+    "singularDisplayName": "Lightbearer Empire",
+    "description": "This is a Lightbearer hero.",
+    "source": "res/ui/panel/icon_common/icon_hero_human.png"
+  },
+  "2": {
+    "id": 2,
+    "codeName": "Orc",
+    "file": "faction_icon/faction_2.webp",
+    "name": "Mauler",
+    "names": {
+      "en": "Mauler"
+    },
+    "displayName": "Maulers",
+    "singularDisplayName": "Maulers",
+    "description": "This is a Mauler hero.",
+    "source": "res/ui/panel/icon_common/icon_hero_orc.png"
+  },
+  "3": {
+    "id": 3,
+    "codeName": "Elf",
+    "file": "faction_icon/faction_3.webp",
+    "name": "Wilder",
+    "names": {
+      "en": "Wilder"
+    },
+    "displayName": "Wilders",
+    "singularDisplayName": "Wilders",
+    "description": "This is a Wilder hero.",
+    "source": "res/ui/panel/icon_common/icon_hero_elf.png"
+  },
+  "4": {
+    "id": 4,
+    "codeName": "Undead",
+    "file": "faction_icon/faction_4.webp",
+    "name": "Graveborn",
+    "names": {
+      "en": "Graveborn"
+    },
+    "displayName": "Graveborn",
+    "singularDisplayName": "Graveborn",
+    "description": "This is a hero from the Graveborn Militia.",
+    "source": "res/ui/panel/icon_common/icon_hero_undead.png"
+  },
+  "5": {
+    "id": 5,
+    "codeName": "Devil",
+    "file": "faction_icon/faction_5.webp",
+    "name": "Hypogean",
+    "names": {
+      "en": "Hypogean"
+    },
+    "displayName": "Hypogeans",
+    "singularDisplayName": "Hypogean",
+    "description": "This is a Hypogean",
+    "source": "res/ui/panel/icon_common/icon_hero_devil.png"
+  },
+  "6": {
+    "id": 6,
+    "codeName": "God",
+    "file": "faction_icon/faction_6.webp",
+    "name": "Celestial",
+    "names": {
+      "en": "Celestial"
+    },
+    "displayName": "Celestials",
+    "singularDisplayName": "Celestial",
+    "description": "This is a Celestial hero.",
+    "source": "res/ui/panel/icon_common/icon_hero_god.png"
+  },
+  "7": {
+    "id": 7,
+    "codeName": "Cross",
+    "file": "faction_icon/faction_7.webp",
+    "name": "Dimensional",
+    "names": {
+      "en": "Dimensional"
+    },
+    "displayName": "Dimensional",
+    "singularDisplayName": "Dimensional",
+    "description": "This is a Dimensional Hero",
+    "source": "res/ui/panel/icon_common/icon_hero_cross.png"
+  },
+  "8": {
+    "id": 8,
+    "codeName": "Dragon",
+    "file": "faction_icon/faction_8.webp",
+    "name": "Draconis",
+    "names": {
+      "en": "Draconis"
+    },
+    "displayName": "Draconis",
+    "singularDisplayName": "Draconis",
+    "description": "This is a Draconis hero.",
+    "source": "res/ui/panel/icon_common_add/icon_hero_dragon.png"
+  }
+}
