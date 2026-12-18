@@ -144,13 +144,8 @@ The assets have been upscaled by using [waifu2x](https://github.com/nihui/waifu2
 
 ## Stats
 <!-- stats-start -->
- - 2,383 unit icons
+ - 2,385 unit icons
  - 3,227 unit icons by id
  - 398,341 framed unit icons
  - 3,312 collection icons
- - 32 elder tree icons
- - 16 faction icons
- - 382 furniture icons
- - 142 relic icons
- - 4 UI icons
 <!-- stats-end -->
