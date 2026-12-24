@@ -123,23 +123,23 @@ Here are some examples:
 ## Scaling
 The assets have been upscaled by using [waifu2x](https://github.com/nihui/waifu2x-ncnn-vulkan). For `unit_icon` or `unit_icon_by_id`, you just need to specify the `_2x` or `_4x` suffix to the asset name to get the upscaled version. For `framed_unit_icon`, only `_2x` is available. Demo:
 
-![Admiral](https://raw.githubusercontent.com/afk-mine/cdn/main/unit_icon/Admiral.webp)
+<!-- scaling-start -->
+![Singnis](https://raw.githubusercontent.com/afk-mine/cdn/main/unit_icon/Singular.webp)
 
-![Admiral_2x](https://raw.githubusercontent.com/afk-mine/cdn/main/unit_icon/Admiral_2x.webp)
+![Singnis 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/unit_icon/Singular_2x.webp)
 
-![Admiral_4x](https://raw.githubusercontent.com/afk-mine/cdn/main/unit_icon/Admiral_4x.webp)
+![Singnis 309E80](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/264_a5_si30_f9_e80.webp)
 
-![Ainz 309E80](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/98_a5_si30_f9_e80.webp)
+![Singnis 309E80 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/264_a5_si30_f9_e80_2x.webp)
 
-![Ainz 309E80 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/98_a5_si30_f9_e80_2x.webp)
+![Regal Frostwing](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/6031.webp)
 
-![Ainz 309E80](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/6015.webp)
+![Regal Frostwing 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/6031_2x.webp)
 
-![Ainz 309E80 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/framed_unit_icon/6015_lvl18_2x.webp)
+![Wayfinder's Mirror](https://raw.githubusercontent.com/afk-mine/cdn/main/collection_icon/23_lvl3_ms8_cl.webp)
 
-![Collection 4](https://raw.githubusercontent.com/afk-mine/cdn/main/collection_icon/4_lvl3_ms8_cl.webp)
-
-![Collection 4](https://raw.githubusercontent.com/afk-mine/cdn/main/collection_icon/4_lvl3_ms8_cl_2x.webp)
+![Wayfinder's Mirror 2x](https://raw.githubusercontent.com/afk-mine/cdn/main/collection_icon/23_lvl3_ms8_cl_2x.webp)
+<!-- scaling-end -->
 
 
 ## Stats
