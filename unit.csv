@@ -257,6 +257,7 @@
 261,"TWOB","Fidella","elite","Celestial","Warrior","tank","Continuous Damage","Buff",false,,,,,,
 262,"Hestia","Hestia","elite","Dimensional","Mage","magician","Buff","Debuff",false,,,,,,
 263,"Ais","Ais Wallenstein","elite","Dimensional","Ranger","archer","Continuous Damage","Burst Damage",false,,,,,,
+264,"Singular","Singnis","legendary","Celestial","Mage","magician","Control","Continuous Damage",true,,,,,,
 1003,"BossDragonKnight","Kane",,"Hypogean","Warrior","tank",,,false,,,,,,
 1004,"DevilWizard","Hypogean Mage",,"Hypogean","Mage","magician",,,false,,,,,,
 1005,"UndeadTank","Hypogean Elite",,"Hypogean","Warrior","tank",,,false,,,,,,

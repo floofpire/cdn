@@ -4206,6 +4206,21 @@
     "isAwakened": false,
     "skins": []
   },
+  "264": {
+    "id": 264,
+    "codeName": "Singular",
+    "names": {
+      "en": "Singnis"
+    },
+    "rarity": "legendary",
+    "faction": "Celestial",
+    "class": "Mage",
+    "job": "magician",
+    "mainRole": "Control",
+    "secondRole": "Continuous Damage",
+    "isAwakened": true,
+    "skins": []
+  },
   "1003": {
     "id": 1003,
     "codeName": "BossDragonKnight",
